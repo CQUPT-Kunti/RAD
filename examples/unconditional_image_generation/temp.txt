@@ -1,0 +1,6 @@
+python change.py \
+  --src ./data/mask_type1/X-ray \
+  --dst ./data/official-X-ray \
+  --modes thick \
+  --method copy \
+  --resize 256
